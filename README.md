@@ -1,6 +1,8 @@
-# Windows 桌面宠物（透明 PNG 序列 + PyQt5）
+# 刀盾狗透明桌面宠物（PyQt5）
 
 把宠物动作视频逐帧去背景，做成可交互的透明桌面宠物。
+
+![刀盾狗动作总览](docs/actions_preview.png)
 
 ---
 
@@ -19,16 +21,20 @@ output_transparent/     # 任务一产物：各动作的透明 PNG 序列
 `output_transparent/` 下每个动作一个目录，内含 `frame_00000.png ...` 与 `meta.json`，
 根目录另有 `index.json` 总索引。动作目录名固定为：
 
-| 目录名 | 含义 | 触发方式 |
-|--------|------|----------|
-| `idle` | 待机浮动 | 默认循环 |
-| `goodbye` | 挥刀告别 | 关机/重启前播放一次 |
-| `happy` | 开心摇动 | 长按循环 |
-| `slash` | 劈砍循环2 | 单击一次 |
-| `sleep` | 蜷缩睡觉 | 闲置 30s 自动循环 |
-| `walk_left` | 向前迈步 | 向左拖拽 |
-| `walk_right` | 向前迈步（翻转） | 向右拖拽 |
-| `walk_fwd` | 向前走路 | 双击 |
+| 目录名 | 含义 |
+|--------|------|
+| `idle` | 待机浮动 |
+| `idle_breath` | 呼吸（默认状态） |
+| `happy` | 开心摇动 |
+| `happy2` | 开心2 |
+| `sleep` | 蜷缩睡觉 |
+| `drowsy` | 犯困 |
+| `random_action` | 随机动作 |
+| `slash` | 劈砍循环 |
+| `slash2` | 劈砍2 |
+| `walk_left` | 向左迈步 |
+| `walk_right` | 向右迈步（翻转） |
+| `click_action` | 单击动作 |
 
 ---
 
