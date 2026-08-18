@@ -1,0 +1,12 @@
+{
+  "action": "random_action",
+  "fps": 24.0,
+  "frames": 119,
+  "size": [
+    300,
+    200
+  ],
+  "flip": false,
+  "method": "chroma",
+  "scale": 0.3546
+}

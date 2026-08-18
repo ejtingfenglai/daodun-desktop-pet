@@ -1,0 +1,146 @@
+{
+  "idle": {
+    "action": "idle",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3922
+  },
+  "idle_breath": {
+    "action": "idle_breath",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3922
+  },
+  "drowsy": {
+    "action": "drowsy",
+    "fps": 30.0,
+    "frames": 300,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3749
+  },
+  "sleep": {
+    "action": "sleep",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.2594
+  },
+  "happy": {
+    "action": "happy",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3478
+  },
+  "happy2": {
+    "action": "happy2",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3914
+  },
+  "random_action": {
+    "action": "random_action",
+    "fps": 24.0,
+    "frames": 119,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3546
+  },
+  "slash": {
+    "action": "slash",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3643
+  },
+  "slash2": {
+    "action": "slash2",
+    "fps": 24.0,
+    "frames": 121,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3883
+  },
+  "click_action": {
+    "action": "click_action",
+    "fps": 30.0,
+    "frames": 150,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.4211
+  },
+  "walk_left": {
+    "action": "walk_left",
+    "fps": 24.0,
+    "frames": 239,
+    "size": [
+      300,
+      200
+    ],
+    "flip": false,
+    "method": "chroma",
+    "scale": 0.3759
+  },
+  "walk_right": {
+    "action": "walk_right",
+    "fps": 24.0,
+    "frames": 239,
+    "size": [
+      300,
+      200
+    ],
+    "flip": true,
+    "method": "chroma",
+    "scale": 0.3759
+  }
+}

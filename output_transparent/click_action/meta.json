@@ -1,0 +1,12 @@
+{
+  "action": "click_action",
+  "fps": 30.0,
+  "frames": 150,
+  "size": [
+    300,
+    200
+  ],
+  "flip": false,
+  "method": "chroma",
+  "scale": 0.4211
+}

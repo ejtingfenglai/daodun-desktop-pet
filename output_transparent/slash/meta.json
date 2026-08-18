@@ -1,0 +1,12 @@
+{
+  "action": "slash",
+  "fps": 24.0,
+  "frames": 121,
+  "size": [
+    300,
+    200
+  ],
+  "flip": false,
+  "method": "chroma",
+  "scale": 0.3643
+}

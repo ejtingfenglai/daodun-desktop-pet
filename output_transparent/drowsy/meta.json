@@ -1,0 +1,12 @@
+{
+  "action": "drowsy",
+  "fps": 30.0,
+  "frames": 300,
+  "size": [
+    300,
+    200
+  ],
+  "flip": false,
+  "method": "chroma",
+  "scale": 0.3749
+}

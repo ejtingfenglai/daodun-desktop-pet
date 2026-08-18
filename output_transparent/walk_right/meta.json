@@ -1,0 +1,12 @@
+{
+  "action": "walk_right",
+  "fps": 24.0,
+  "frames": 239,
+  "size": [
+    300,
+    200
+  ],
+  "flip": true,
+  "method": "chroma",
+  "scale": 0.3759
+}

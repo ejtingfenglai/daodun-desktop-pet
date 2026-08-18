@@ -1,0 +1,17 @@
+# ===== PyInstaller 构建产物（每个版本 ~100-165MB，禁止提交） =====
+build_*/
+dist_*/
+build/
+dist/
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 临时/诊断产物 =====
+_stale_trash/
+_diagnose/
+
+# ===== 可执行文件（156MB 超过 GitHub 单文件 100MB 限制，改走 Release 发布） =====
+*.exe
