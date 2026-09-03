@@ -1,0 +1,30 @@
+# ===== cpp_pet 构建/运行产物 —— 不提交 GitHub =====
+
+# 工具链与打包缓存（mingw64 超 900MB）
+mingw64/
+tools/
+dist_cpp/
+_test_archive/
+_assets_zl/
+_tseq/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 二进制与构建产物（blob/manifest/data.o 均可由 pack_assets_half.py 从 output_transparent 重建）
+*.exe
+*.o
+*.obj
+*.res
+assets_blob.bin
+*_blob.bin
+
+# 备份副本（*.bak_*）
+*.bak_*
+
+# 诊断/临时取证
+_diagnose/
+_diag_*.py
+st_*.raw
+selftest_*

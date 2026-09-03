@@ -1,0 +1,8 @@
+# 直接运行桌宠只需 PyQt5
+PyQt5
+
+# 用 remove_bg.py 重新生成透明 PNG 素材时所需
+opencv-python
+numpy
+scipy
+Pillow
